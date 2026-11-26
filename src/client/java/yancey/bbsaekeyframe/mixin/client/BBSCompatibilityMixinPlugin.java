@@ -36,17 +36,15 @@ public class BBSCompatibilityMixinPlugin implements IMixinConfigPlugin {
 
     @Override
     public void onLoad(String mixinPackage) {
-        IMixinConfigPlugin.super.onLoad(mixinPackage);
     }
 
     @Override
     public String getRefMapperConfig() {
-        return IMixinConfigPlugin.super.getRefMapperConfig();
+        return null;
     }
 
     @Override
     public void acceptTargets(Set<String> myTargets, Set<String> otherTargets) {
-        IMixinConfigPlugin.super.acceptTargets(myTargets, otherTargets);
     }
 
     @Override
@@ -56,11 +54,9 @@ public class BBSCompatibilityMixinPlugin implements IMixinConfigPlugin {
 
     @Override
     public void preApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {
-        IMixinConfigPlugin.super.preApply(targetClassName, targetClass, mixinClassName, mixinInfo);
     }
 
     @Override
     public void postApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {
-        IMixinConfigPlugin.super.postApply(targetClassName, targetClass, mixinClassName, mixinInfo);
     }
 }
